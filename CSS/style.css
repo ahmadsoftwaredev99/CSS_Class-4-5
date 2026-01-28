@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+
+/* @import url('./bg.css'); link another css file */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+.box1{
+    background-color: aqua;
+   /* font-family: "Bebas Neue", sans-serif;
+   font-size: 30px;
+   font-style: italic;
+   font-weight: bolder; */
+   height: 100px;
+    width: 200px;
+    padding: 5px;
+    margin: 10px;
+    
+}
+
+
+.box2{
+    background-color: yellowgreen;
+    height: 100px;
+    width: 200px;
+    padding: 5px;
+    margin: 10px;
+     border: 2px solid black;
+    outline: 5px solid red;
+    outline-offset: 2px;
+    border-radius: 5px;
+    /* overflow-x :scroll ;
+    white-space: nowrap; */
+   
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: black; */
+   
+
+
+
+}
+
+
+/* @font-face {
+    font-family: "Ahmad";
+    src: url('../PlaywritePL-VariableFont_wght.ttf');
+} */
